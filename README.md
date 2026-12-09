@@ -1,4 +1,4 @@
-# Trasna LEXI-R10 Arduino schield board
+# Trasna LEXI-R10 Arduino shield board
 
 The LEXI-ADAM UNO Shield is an open-source cellular expansion board for the Arduino UNO or Arduino UNO Q platforms. It uses the ultra-small LEXI-R10 series or ADAM-R11 series LTE Cat 1bis cellular modules. 
 
